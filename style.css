@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle, #0d0d0d, #1a1a2e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    color: #fff;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,255,255,0.5);
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 2.2em;
+    color: #00ffcc;
+    text-shadow: 2px 2px #000;
+}
+
+.info {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+canvas {
+    background: #111;
+    border: 3px solid #00ffcc;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 20px auto;
+    position: relative;
+    z-index: 2;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    background: linear-gradient(90deg,#00ffcc,#00bfff);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #111;
+    margin: 5px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.buttons button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0,255,255,0.7);
+}
+
+#score,#level,#highScore {color:#fffa65;text-shadow:1px 1px #000;}
+
+@media(max-width:450px){canvas{width:90%;height:90%;}}
